@@ -1,0 +1,82 @@
+title: "[Nowy projekt] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tu proponujesz nowy projekt dla szkoły albo przeniesienie repo, które już masz, do organizacji Górka Dev. Całą drogę krok po kroku opisuje [NOWY-PROJEKT.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/NOWY-PROJEKT.md).
+
+        Jak to idzie: wątek wisi **7 dni**, każdy może dopytać albo zgłosić uwagi. Jeśli nie ma sprzeciwu, właściciel tworzy repo (albo przyjmuje transfer) i zespół projektu, a projekt trafia do [PROJEKTY.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/PROJEKTY.md).
+  - type: dropdown
+    id: droga
+    attributes:
+      label: Co chcesz zrobić?
+      options:
+        - Nowy projekt od zera
+        - Przenieść repo, które już mam
+    validations:
+      required: true
+  - type: input
+    id: nazwa
+    attributes:
+      label: Nazwa projektu
+      placeholder: "np. gorkaplan"
+    validations:
+      required: true
+  - type: textarea
+    id: co
+    attributes:
+      label: Co to ma robić?
+      description: Jaki problem w szkole rozwiązuje? Na start wystarczą dwa, trzy zdania.
+    validations:
+      required: true
+  - type: textarea
+    id: dla-kogo
+    attributes:
+      label: Dla kogo?
+      description: Uczniowie, nauczyciele, konkretna klasa, radio, samorząd. Ile mniej więcej osób będzie z tego korzystać?
+    validations:
+      required: true
+  - type: input
+    id: opiekun
+    attributes:
+      label: Kto będzie opiekunem?
+      description: Nick na GitHubie. Opiekun odpowiada na zgłoszenia i pilnuje projektu. Najlepiej ktoś, kto nie kończy szkoły w tym roku.
+      placeholder: "@twoj-nick"
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Link do repo
+      description: Przy przenoszeniu albo jeśli kod już gdzieś jest.
+    validations:
+      required: false
+  - type: textarea
+    id: stack
+    attributes:
+      label: Stack i hosting
+      description: Język, framework, baza danych, gdzie będzie działać. Jeśli jeszcze nie wiesz, napisz to.
+    validations:
+      required: false
+  - type: dropdown
+    id: logowanie
+    attributes:
+      label: Logowanie uczniów
+      options:
+        - Przez GorkaAPI
+        - Własne logowanie
+        - Bez logowania
+        - Jeszcze nie wiem
+    validations:
+      required: true
+  - type: checkboxes
+    id: zanim
+    attributes:
+      label: Zanim wyślesz
+      options:
+        - label: Przeczytałem NOWY-PROJEKT.md
+          required: true
+        - label: Projekt nie będzie zbierać więcej danych uczniów, niż naprawdę potrzebuje
+          required: true
+        - label: "Przy przenoszeniu: w repo i w jego historii nie ma sekretów, płatnych fontów ani zdjęć ludzi bez ich zgody"
+          required: false

@@ -1,0 +1,58 @@
+title: "[Opinia] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Korzystasz z naszych apek w szkole? Napisz, co działa, co wkurza i czego brakuje. Programować nie musisz, a każda opinia trafia do opiekuna apki.
+
+        Coś w ogóle nie działa? Też pisz tutaj, opiekun przeniesie to do zgłoszeń.
+  - type: dropdown
+    id: apka
+    attributes:
+      label: Której apki dotyczy?
+      options:
+        - GórkaGuesser (gorkaguesser.pl)
+        - Radio Górka (prośby o piosenki)
+        - Gazetka na korytarzu
+        - Logowanie GorkaAPI (gorkaapi.pl)
+        - gorkasklep
+        - Innej albo kilku naraz
+    validations:
+      required: true
+  - type: dropdown
+    id: rodzaj
+    attributes:
+      label: Co chcesz przekazać?
+      options:
+        - Coś nie działa
+        - Coś jest niewygodne albo wkurza
+        - Czegoś brakuje
+        - Coś jest super
+    validations:
+      required: true
+  - type: textarea
+    id: opis
+    attributes:
+      label: Opisz to
+      description: Co robiłeś, co się stało i czego się spodziewałeś. Zrzut ekranu bardzo pomaga.
+    validations:
+      required: true
+  - type: dropdown
+    id: urzadzenie
+    attributes:
+      label: Na czym?
+      options:
+        - Telefon z Androidem
+        - iPhone
+        - Komputer
+        - Ekran w szkole
+        - Nie dotyczy
+    validations:
+      required: false
+  - type: checkboxes
+    id: prywatnosc
+    attributes:
+      label: Prywatność
+      options:
+        - label: Na zrzutach nie ma cudzych danych (nazwisk, e-maili, wiadomości)
+          required: true

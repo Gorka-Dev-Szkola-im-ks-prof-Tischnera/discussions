@@ -1,0 +1,62 @@
+title: "[Dołączam] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fajnie, że jesteś! Przedstaw się krótko i napisz, przy czym chcesz pomóc. Nie musisz umieć programować: przydają się też testy, grafika, teksty i pomysły.
+
+        Nie podawaj tu numeru telefonu ani adresu. Opiekun odpisze w wątku albo złapie cię w szkole.
+  - type: textarea
+    id: o-sobie
+    attributes:
+      label: Kilka słów o sobie
+      description: Co cię kręci i w czym już coś robiłeś. Klasy ani nazwiska podawać nie musisz.
+    validations:
+      required: true
+  - type: dropdown
+    id: projekt
+    attributes:
+      label: Przy którym projekcie chcesz pomóc?
+      multiple: true
+      options:
+        - GorkaAPI
+        - GórkaGuesser
+        - Radio Górka
+        - Gazetka Elektroniczna
+        - gorkasklep
+        - Nowy projekt
+        - Obojętnie, pokażcie mi coś
+    validations:
+      required: true
+  - type: dropdown
+    id: co
+    attributes:
+      label: Co chcesz robić?
+      multiple: true
+      options:
+        - Strony i aplikacje (frontend)
+        - Serwery i bazy danych (backend)
+        - Aplikacje mobilne
+        - Testy i zgłaszanie błędów
+        - Grafika i UX
+        - Teksty, dokumentacja, tłumaczenia
+        - Jeszcze nie wiem
+    validations:
+      required: true
+  - type: dropdown
+    id: poziom
+    attributes:
+      label: Doświadczenie z kodem
+      options:
+        - Dopiero zaczynam
+        - Coś już napisałem
+        - Robię własne projekty
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link do czegoś twojego (opcjonalnie)
+      description: Repo, strona, projekt. Nie trzeba.
+    validations:
+      required: false

@@ -1,0 +1,36 @@
+title: "[Pokaz] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pochwal się! Funkcja, którą właśnie skończyłeś, własny projekt na bazie naszego kodu, apka z logowaniem przez GorkaAPI albo dobre zdjęcie gazetki na korytarzu.
+
+        Na zdjęciach i nagraniach nie pokazuj innych osób bez ich zgody.
+  - type: input
+    id: co
+    attributes:
+      label: Co pokazujesz? (jednym zdaniem)
+    validations:
+      required: true
+  - type: textarea
+    id: opis
+    attributes:
+      label: Opis
+      description: Jak to działa, z czego to zrobiłeś, co było najtrudniejsze. Wrzuć zrzuty ekranu albo krótki film.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link (repo, demo, PR)
+    validations:
+      required: false
+  - type: dropdown
+    id: feedback
+    attributes:
+      label: Chcesz uwag do kodu?
+      options:
+        - Tak, chętnie przyjmę review
+        - Nie, tylko się chwalę
+    validations:
+      required: true

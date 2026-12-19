@@ -1,0 +1,52 @@
+title: "[Pytanie] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nie ma głupich pytań. Zanim zapytasz, sprawdź wyszukiwarką u góry, czy ktoś nie pytał już o to samo. Gdy dostaniesz odpowiedź, która pomogła, kliknij **Mark as answer**.
+
+        Dziur w zabezpieczeniach **nie** opisuj tutaj. Zgłoś je prywatnie, tak jak opisuje [SECURITY.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/SECURITY.md).
+  - type: dropdown
+    id: projekt
+    attributes:
+      label: Którego projektu dotyczy?
+      options:
+        - GorkaAPI (logowanie)
+        - GórkaGuesser
+        - Radio Górka
+        - Gazetka Elektroniczna
+        - gorkasklep
+        - Git i GitHub ogólnie
+        - Inne
+    validations:
+      required: true
+  - type: textarea
+    id: pytanie
+    attributes:
+      label: Pytanie
+      description: Co próbujesz zrobić i co ci nie wychodzi?
+    validations:
+      required: true
+  - type: textarea
+    id: probowalem
+    attributes:
+      label: Co już próbowałeś?
+      description: Komendy, które wpisałeś, strony, które czytałeś.
+    validations:
+      required: false
+  - type: textarea
+    id: blad
+    attributes:
+      label: Komunikat błędu
+      description: Wklej jako tekst. Usuń z niego hasła i tokeny.
+      render: shell
+    validations:
+      required: false
+  - type: input
+    id: system
+    attributes:
+      label: System i wersje
+      placeholder: "np. Windows 11, Node 22, Python 3.12"
+    validations:
+      required: false
