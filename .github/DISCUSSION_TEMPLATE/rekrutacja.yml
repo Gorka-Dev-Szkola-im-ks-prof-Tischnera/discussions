@@ -5,11 +5,22 @@ body:
       value: |
         Fajnie, że jesteś! Przedstaw się krótko i napisz, przy czym chcesz pomóc. Nie musisz umieć programować: przydają się też testy, grafika, teksty i pomysły.
 
+        Zgłaszasz siebie albo kogoś na opiekuna projektu? To też tutaj. Zasady są w [GOVERNANCE.md](https://github.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/blob/HEAD/GOVERNANCE.md).
+
         Nie podawaj tu numeru telefonu ani adresu. Opiekun odpisze w wątku albo złapie cię w szkole.
+  - type: dropdown
+    id: rodzaj
+    attributes:
+      label: Czego dotyczy wątek?
+      options:
+        - Chcę dołączyć
+        - Zgłoszenie na opiekuna projektu
+    validations:
+      required: true
   - type: textarea
     id: o-sobie
     attributes:
-      label: Kilka słów o sobie
+      label: Kilka słów o sobie (albo o osobie, którą zgłaszasz)
       description: Co cię kręci i w czym już coś robiłeś. Klasy ani nazwiska podawać nie musisz.
     validations:
       required: true

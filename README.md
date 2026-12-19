@@ -10,11 +10,11 @@ To repo napędza **[Dyskusje organizacji Górka Dev](https://github.com/orgs/Gor
 |---|---|---|
 | 📣 [Ogłoszenia](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/og%C5%82oszenia) | wydania, przerwy, zmiany zasad. Wątki zakładają tylko opiekunowie, komentować może każdy | |
 | 🚀 [Nowy projekt](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/nowy-projekt) | nowa apka dla szkoły albo przeniesienie twojego repo do organizacji | [napisz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=nowy-projekt) |
-| 💡 [Pomysły](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/pomys%C5%82y) | nowa funkcja albo poprawka w apce, która już działa | [napisz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=pomys%C5%82y) |
+| 💡 [Nowe funkcje](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/nowe-funkcje) | pomysł na funkcję albo poprawkę w apce, która już działa | [napisz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=nowe-funkcje) |
 | 🙏 [Pytania](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/pytania) | coś nie działa przy uruchamianiu, nie wiesz, od czego zacząć | [napisz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=pytania) |
 | 🗣️ [Opinie o apkach](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/opinie-o-apkach) | dla wszystkich uczniów i nauczycieli: co działa, co wkurza, czego brakuje | [napisz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=opinie-o-apkach) |
 | 🙌 [Pokaz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/pokaz) | zrobiłeś coś na bazie naszego kodu albo z logowaniem przez GorkaAPI | [napisz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=pokaz) |
-| 🤝 [Dołączam](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/do%C5%82%C4%85czam) | chcesz dołączyć do Górka Dev albo do konkretnego projektu | [napisz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=do%C5%82%C4%85czam) |
+| 🤝 [Rekrutacja](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/rekrutacja) | chcesz dołączyć do Górka Dev albo do konkretnego projektu, też jako opiekun | [napisz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=rekrutacja) |
 | 🗳️ [Ankiety](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/ankiety) | głosowania nad pomysłami i decyzjami organizacji | [napisz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=ankiety) |
 | 💬 [Luźne gadki](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/categories/lu%C5%BAne-gadki) | wszystko inne o programowaniu, szkole i Górka Dev | [napisz](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions/new?category=lu%C5%BAne-gadki) |
 
@@ -49,7 +49,8 @@ Całą drogę, minimum dla każdego repo i checklistę przed upublicznieniem opi
 
 ## <img src="https://raw.githubusercontent.com/Gorka-Dev-Szkola-im-ks-prof-Tischnera/.github/main/profile/assets/icons/ludzie.svg" width="28" height="28" alt="">&nbsp;Dla opiekunów
 
-- **Formularze** kategorii są w [`.github/DISCUSSION_TEMPLATE/`](.github/DISCUSSION_TEMPLATE). Nazwa pliku to slug kategorii, razem z polskimi znakami (`pomysły.yml`, `dołączam.yml`). Slug widać w adresie kategorii.
+- **Formularze** kategorii są w [`.github/DISCUSSION_TEMPLATE/`](.github/DISCUSSION_TEMPLATE). Nazwa pliku to slug kategorii (`nowe-funkcje.yml`), a slug widać w adresie kategorii.
+- **Kategoria z formularzem musi mieć nazwę bez polskich znaków.** GitHub robi slug z nazwy razem z ogonkami (`pomysły`), a formularza dla takiego sluga już nie wczytuje. Dlatego mamy *Nowe funkcje* i *Rekrutację*, a nie *Pomysły* i *Dołączam*. Ogłoszenia i Luźne gadki formularzy nie mają, więc ogonki im nie szkodzą.
 - **Zmiana nazwy kategorii zmienia jej slug.** Po zmianie przemianuj plik formularza, inaczej formularz przestanie działać.
 - Ogłoszenia, Ankiety i Luźne gadki nie mają formularzy. Ankiety nie mogą ich mieć.
 - Pomysł, który zamienia się w robotę: w wątku kliknij **Create issue from discussion** i wybierz repo projektu.
@@ -62,6 +63,6 @@ Całą drogę, minimum dla każdego repo i checklistę przed upublicznieniem opi
 
 This repository powers the [Górka Dev organization discussions](https://github.com/orgs/Gorka-Dev-Szkola-im-ks-prof-Tischnera/discussions). There is no code here, only the category forms and this README.
 
-Categories: Announcements (maintainers only), New project, Ideas, Questions (with answers), App feedback (for every student and teacher), Show and tell, Joining, Polls and Off-topic. Reproducible bugs go to the issues of the app's own repository, and security problems must be reported privately as described in SECURITY.md. Please follow the Code of Conduct and never post other people's personal data.
+Categories: Announcements (maintainers only), New project, New features, Questions (with answers), App feedback (for every student and teacher), Show and tell, Joining the team, Polls and Off-topic. Reproducible bugs go to the issues of the app's own repository, and security problems must be reported privately as described in SECURITY.md. Please follow the Code of Conduct and never post other people's personal data.
 
-Category forms live in `.github/DISCUSSION_TEMPLATE/`; each file is named after the category slug, Polish characters included. Renaming a category changes its slug, so rename the form file as well.
+Category forms live in `.github/DISCUSSION_TEMPLATE/`; each file is named after the category slug. GitHub does not load forms for slugs with non-ASCII characters, so categories that have a form use names without Polish diacritics. Renaming a category changes its slug, so rename the form file as well.
